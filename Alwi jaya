@@ -1,0 +1,11 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Pertamaku</title>
+</head>
+<body style="background-color: #f0f0f0; text-align: center; font-family: sans-serif;">
+    <h1>Halo Dunia!</h1>
+    <p>Situs ini dibuat full dari HP lho.</p>
+</body>
+</html>
